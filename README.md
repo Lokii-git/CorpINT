@@ -34,6 +34,8 @@ python3 corpint.py -d microsoft.com
 python3 corpint.py -d microsoft.com
 ```
 
+**💡 Pro Tip**: If using Kali Linux, use Ctrl+Left Click to open the URLs directly in your default browser!
+
 ### Example Output
 ```
 CorpINT Lite - Manual Search Queries
