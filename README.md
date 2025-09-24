@@ -20,7 +20,7 @@ A lightweight Python tool that generates prioritized Google search queries to he
 
 ```bash
 # Clone the repository
-git clone https://github.com/yourusername/CorpINT.git
+git clone https://github.com/Lokii-git/CorpINT.git
 cd CorpINT
 
 # Run the tool
